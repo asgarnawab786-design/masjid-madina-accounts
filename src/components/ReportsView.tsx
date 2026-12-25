@@ -4,7 +4,7 @@ import {
   Printer,
   Share2,
 } from 'lucide-react';
-import { getMonthKey, getTodayISO } from '../constants/defaults';
+import { getMonthKey, getTodayISO, LOGO_URL } from '../constants/defaults';
 import type {
   MosqueProfile,
   OpeningBalanceSetting,
@@ -342,7 +342,7 @@ export function ReportsView({
         {/* Mosque Letterhead on EVERY Report */}
         <header className="report-letterhead">
           <div className="report-letterhead-main">
-            <img src="/logo.png" alt={mosque.name} className="report-logo" />
+            <img src={LOGO_URL} alt={mosque.name} className="report-logo" />
             <div>
               <h2 className="report-mosque-name">{mosque.name}</h2>
               <p className="report-mosque-addr">{mosque.address}</p>

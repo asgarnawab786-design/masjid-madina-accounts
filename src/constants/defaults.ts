@@ -7,6 +7,8 @@ import type {
 
 export const DEFAULT_ADMIN_PIN = '1234';
 
+export const LOGO_URL = `${import.meta.env.BASE_URL}logo.png`;
+
 export const DEFAULT_MOSQUE_PROFILE: MosqueProfile = {
   name: 'جامع مسجد مدینہ',
   address: 'چک نمبر 3/4 ایل، اوکاڑہ',

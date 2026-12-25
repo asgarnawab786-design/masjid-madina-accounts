@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { Lock, ShieldCheck } from 'lucide-react';
+import { LOGO_URL } from '../constants/defaults';
 import type { MosqueProfile, SecuritySetting } from '../types/accounting';
 import { verifyPin } from '../utils/security';
 
@@ -42,7 +43,7 @@ export function PinModal({ open, mosque, security, onSuccess, onClose }: PinModa
   return (
     <div className="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="pin-modal-title">
       <div className="modal-card">
-        <img src="/logo.png" alt={mosque.name} className="modal-logo" />
+        <img src={LOGO_URL} alt={mosque.name} className="modal-logo" />
         <h3 id="pin-modal-title" className="modal-title">
           ایڈمن لاگ ان
         </h3>

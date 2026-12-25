@@ -22,7 +22,7 @@ import { RecordsView } from './components/RecordsView';
 import { ReportsView } from './components/ReportsView';
 import { SettingsView } from './components/SettingsView';
 import { TransactionModule } from './components/TransactionModule';
-import { DEFAULT_MOSQUE_PROFILE, getMonthKey } from './constants/defaults';
+import { DEFAULT_MOSQUE_PROFILE, getMonthKey, LOGO_URL } from './constants/defaults';
 import {
   addCategoryRecord,
   addTransactionRecord,
@@ -301,7 +301,7 @@ export default function App() {
   if (loadError) {
     return (
       <div className="splash-screen">
-        <img src="/logo.png" alt={DEFAULT_MOSQUE_PROFILE.name} className="splash-logo" />
+        <img src={LOGO_URL} alt={DEFAULT_MOSQUE_PROFILE.name} className="splash-logo" />
         <h1 className="splash-title">{DEFAULT_MOSQUE_PROFILE.name}</h1>
         <p className="splash-sub">{loadError}</p>
         <button type="button" className="btn btn-gold" onClick={reloadDatabase}>
@@ -314,7 +314,7 @@ export default function App() {
   if (!state || !dashboardMetrics) {
     return (
       <div className="splash-screen">
-        <img src="/logo.png" alt={DEFAULT_MOSQUE_PROFILE.name} className="splash-logo" />
+        <img src={LOGO_URL} alt={DEFAULT_MOSQUE_PROFILE.name} className="splash-logo" />
         <h1 className="splash-title">{DEFAULT_MOSQUE_PROFILE.name}</h1>
         <p className="splash-sub">آف لائن ڈیٹا بیس لوڈ ہو رہا ہے...</p>
       </div>
@@ -328,7 +328,7 @@ export default function App() {
       {/* Desktop Sidebar */}
       <aside className="sidebar no-print" aria-label="مین نیویگیشن">
         <div className="sidebar-brand">
-          <img src="/logo.png" alt={mosque.name} className="sidebar-logo" />
+          <img src={LOGO_URL} alt={mosque.name} className="sidebar-logo" />
           <div className="sidebar-brand-text">
             <div className="mosque-name">{mosque.name}</div>
             <div className="mosque-addr">{mosque.address}</div>
@@ -400,7 +400,7 @@ export default function App() {
       {/* Mobile Header */}
       <header className="mobile-topbar no-print">
         <div className="mobile-brand">
-          <img src="/logo.png" alt={mosque.name} />
+          <img src={LOGO_URL} alt={mosque.name} />
           <div>
             <div className="mobile-brand-name">{mosque.name}</div>
             <div className="mobile-brand-addr">{mosque.address}</div>

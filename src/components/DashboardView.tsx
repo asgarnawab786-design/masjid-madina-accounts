@@ -20,6 +20,7 @@ import {
   XAxis,
   YAxis,
 } from 'recharts';
+import { LOGO_URL } from '../constants/defaults';
 import type {
   ActivePage,
   CategoryBreakdownItem,
@@ -79,7 +80,7 @@ export function DashboardView({
         </svg>
 
         <div className="hero-identity">
-          <img src="/logo.png" alt={mosque.name} className="hero-logo" />
+          <img src={LOGO_URL} alt={mosque.name} className="hero-logo" />
           <div>
             <h1 className="hero-title">{mosque.name}</h1>
             <div className="hero-subtitle">
